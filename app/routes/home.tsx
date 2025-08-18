@@ -17,15 +17,14 @@ export default function Home() {
           <h1>Track your Applications & Resume Ratings</h1>
           <h2>Review your submissions and check AI-powered feedback.</h2>
         </div>
+        {resumes.length > 0 && (
+          <div className="resume-section">
+            {resumes.map((resume) => (
+              <ResumeCard key={resume.id} res={resume} />
+            ))}
+          </div>
+        )}
       </section>
-
-      {resumes.length > 0 && (
-        <div className="resume-section">
-          {resumes.map((resume) => {
-            return <ResumeCard key={resume.id} res={resume} />;
-          })}
-        </div>
-      )}
     </main>
   );
 }
