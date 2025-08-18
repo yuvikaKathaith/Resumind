@@ -82,10 +82,10 @@ form {
     @apply flex flex-col items-center gap-8 max-w-4xl text-center;
   }
   .resume-section {
-    @apply grid grid-cols-1 md:grid-cols-3 gap-6 sm:w-full md:w-[400px] max-w-[1850px];
+    @apply grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-20 sm:w-full md:max-w-[1700px] max-w-[1850px];
   }
   .resume-card {
-    @apply flex flex-col gap-8 h-[560px] w-full lg:w-[450px] xl:w-[490px] bg-white rounded-2xl p-4;
+    @apply flex flex-col gap-8 h-[560px] w-full md:w-[250px] lg:w-[250px] xl:w-[450px] bg-white rounded-2xl p-4;
   }
 
   .resume-card-header {
